@@ -3,7 +3,7 @@
 [![Manuscript](https://img.shields.io/badge/manuscript-TeX%20%7C%20DOCX%20%7C%20PDF-000000)](manuscript/Residual_Loyalty_Manuscript.pdf)
 [![Evidence](https://img.shields.io/badge/evidence-frozen%20artifacts-2f855a)](docs/EVIDENCE_GUIDE.md)
 [![Release checks](https://img.shields.io/badge/release%20checks-5%20passing-2f855a)](tests/test_evidence_contract.py)
-[![License](https://img.shields.io/badge/code-MIT-555555)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 Residual Loyalty studies learned company preferences and conversational
 advocacy in language-model organisms. The central result is a measurement warning:
@@ -168,6 +168,6 @@ Use [`CITATION.cff`](CITATION.cff) or cite the repository and manuscript title.
 
 ## License
 
-Repository code is available under the [MIT License](LICENSE). Third-party
+Repository code is available under the [MIT + No Claude (MITNC-1.0)](LICENSE). Third-party
 models, datasets, papers, and cited repositories remain subject to their own
 terms.
